@@ -31,5 +31,5 @@
 * 1 GPU: `mpirun_rochpl -P 1 -Q 1 -N  158080 --NB 640`
 * 2 GPU: `mpirun_rochpl -P 2 -Q 1 -N  222720 --NB 640`
 * 4 GPU: `mpirun_rochpl -P 2 -Q 2 -N  316160 --NB 640`
-* 4 GPU: `mpirun_rochpl -P 2 -Q 2 -N  445440 --NB 640`
+* 8 GPU: `mpirun_rochpl -P 2 -Q 2 -N  445440 --NB 640`
 
