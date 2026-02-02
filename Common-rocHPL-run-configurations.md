@@ -33,3 +33,8 @@
 * 4 GPU: `mpirun_rochpl -P 2 -Q 2 -N  316160 --NB 640`
 * 8 GPU: `mpirun_rochpl -P 2 -Q 4 -N  445440 --NB 640`
 
+### MI355X-288GB
+* 1 GPU: `mpirun_rochpl -P 1 -Q 1 -N 193280 --NB 896`
+* 2 GPU: `mpirun_rochpl -P 2 -Q 1 -N 273280 --NB 896`
+* 4 GPU: `mpirun_rochpl -P 2 -Q 2 -N 387072 --NB 896`
+* 8 GPU: `mpirun_rochpl -P 2 -Q 4 -N 546560 --NB 896`
